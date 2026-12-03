@@ -123,6 +123,7 @@ Production-ready workflow skills that document exact API actions, workflow diagr
 
 - [AI Company Researcher](https://github.com/mayooear/ai-company-researcher) - Automates company research and lead prospecting with LangGraph and Firecrawl.
 - [Business Leads AI Automation](https://github.com/asiifdev/business-leads-ai-automation) - Google Maps scraper + AI-powered email/WhatsApp templates for local business lead gen. *68+ stars*
+- [GMapsScraper](https://github.com/gmapsscraper/gmapsscraper) - Open-source Chrome extension that extracts Google Maps business leads (names, phones, emails, ratings). Also available via REST API and MCP server at [gmapsscraper.io](https://gmapsscraper.io).
 - [Zeo Client Acquisition](https://github.com/yashab-cyber/zeo) - Complete AI-powered client acquisition and engagement system for B2B companies.
 - [Skales](https://github.com/skalesapp/skales) - Free AI desktop agent that automates email, calendar, browser, code gen across 13+ AI providers. *600+ stars*
 
