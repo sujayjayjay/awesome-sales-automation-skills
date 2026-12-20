@@ -118,6 +118,7 @@ Production-ready workflow skills that document exact API actions, workflow diagr
 
 - [OpenOutreach](https://github.com/eracle/OpenOutreach) - Describe your product → Define target → AI finds leads → Generates messages → Sends on LinkedIn. *1.2K+ stars*
 - [MarketMeNow](https://github.com/thearnavrustagi/marketmenow) - Agentic outbound marketing automation for startups. ClawCompatible.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Lead Generation & Prospecting
 
