@@ -153,6 +153,7 @@ Claude Code / Cursor / Codex skills specifically designed for sales workflows.
 - [AgentKits Marketing](https://github.com/aitytech/agentkits-marketing) - Enterprise marketing automation compatible with Claude Code, Cursor, Copilot.
 - [MarketMeNow](https://github.com/thearnavrustagi/marketmenow) - Outbound marketing automation as ClawCompatible skill.
 - [Azure CEO](https://github.com/cogitomancer/azure-ceo) - Multi-agent architecture for scalable marketing automation using Azure AI.
+- [Leadsets GTM Skills](https://github.com/leadsets/leadsets-skills) - MIT-licensed skills for Claude, ChatGPT and Cursor that build B2B prospect lists, enrich and verify contacts, research accounts and clean CRM records through the Leadsets API and MCP server.
 
 ---
 
