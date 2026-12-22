@@ -125,6 +125,7 @@ Production-ready workflow skills that document exact API actions, workflow diagr
 - [Business Leads AI Automation](https://github.com/asiifdev/business-leads-ai-automation) - Google Maps scraper + AI-powered email/WhatsApp templates for local business lead gen. *68+ stars*
 - [Zeo Client Acquisition](https://github.com/yashab-cyber/zeo) - Complete AI-powered client acquisition and engagement system for B2B companies.
 - [Skales](https://github.com/skalesapp/skales) - Free AI desktop agent that automates email, calendar, browser, code gen across 13+ AI providers. *600+ stars*
+- [CRMForAgents](https://crmforagents.ai) - AI-powered CRM for sales and real estate agents with pipeline tracking and automated follow-up workflows.
 
 ### Sales Content & Copywriting
 
